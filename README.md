@@ -25,10 +25,10 @@ O ponto de partida foi o template [Shopify Product Catalog, da Lovable](https://
 ## Prévia do projeto
 
 ### Desktop
-<img src="docs/screenshot-home-desktop.png" alt="Screenshot Home Desktop" width="100%">
+<img src="./.github/screenshot-home-desktop.png" alt="Screenshot Home Desktop" width="100%">
 
 ### Mobile
-<img src="docs/screenshot-home-mobile.png" alt="Screenshot Home Mobile" width="300px">
+<img src="./.github/screenshot-home-mobile.png" alt="Screenshot Home Mobile" width="300px">
 
 ## ✨ Funcionalidades implementadas
 
@@ -55,12 +55,48 @@ O ponto de partida foi o template [Shopify Product Catalog, da Lovable](https://
 ## 📁 Estrutura do projeto
 
 ```text
+## 📁 Estrutura do projeto
+
+```text
 raw-foodstore/
+├── .github/
+│   ├── screenshot-home-desktop.png
+│   └── screenshot-home-mobile.png
+│
+├── .vscode/
+│   └── settings.json
+│
+├── design/
+│   ├── brand/
+│   │   ├── logo/
+│   │   ├── previa-social/
+│   │   └── README.md
+│   └── moodboard/
+│
+├── img/
+│   ├── imagens dos produtos (.jpg)
+│   ├── ícones de busca e carrinho (.png)
+│   ├── favicon.ico
+│   ├── favicon.svg
+│   ├── apple-touch-icon.png
+│   └── previa-social-1280x640.png
+│
 ├── index.html
 ├── escondidinho-de-mandioca.html
+├── reset.css
 ├── style.css
-└── README.md
+├── README.md
+└── LICENSE
 ```
+
+**Organização das pastas:**
+
+- `.github/`: capturas de tela utilizadas na documentação do projeto.
+- `.vscode/`: configurações específicas do Visual Studio Code.
+- `design/`: materiais de identidade visual, logotipos, prévias para redes sociais e referências de design.
+- `img/`: imagens dos produtos, ícones e recursos gráficos utilizados no site.
+
+Os arquivos HTML representam as páginas da loja. Os arquivos CSS concentram a normalização e a estilização da interface.
 
 ## 🧪 Resultados e validação
 
